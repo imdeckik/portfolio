@@ -6,7 +6,7 @@ type CaseStudySectionProps = {
   id?: string;
 };
 
-export default function CaseStudySectionProps({
+export default function CaseStudySection({
   label,
   title,
   description,

@@ -1,5 +1,6 @@
 import Container from "@/app/components/Container";
 import ProjectCard from "@/app/components/ProjectCard";
+import { projects } from "@/app/data/projects";
 
 export default function Home() {
   return (
@@ -31,34 +32,22 @@ export default function Home() {
           Projects
         </span>
         <div className="grid grid-cols-6 gap-6">
-          {/* Row 1 - two cards */}
-          <div className="col-span-6 md:col-span-3">
-            <ProjectCard
-              title="Building an AI-powered search engine"
-              category="Product design"
-              year="2026"
-              href="/work/search-sensei"
-              src="/images/ss-traditional-mode-results.png"
-            />
-          </div>
-          <div className="col-span-6 md:col-span-3">
-            <ProjectCard
-              title="Kintra: design to development"
-              category="SwiftUI development"
-              year="2025"
-              info="· Coming soon"
-            />
-          </div>
-
-          {/* Row 2 - full width card */}
-          <div className="col-span-6">
-            <ProjectCard
-              title="Spender"
-              category="Mobile design"
-              year="2026"
-              info="· Coming soon"
-            />
-          </div>
+          {/* Cards come from app/data/projects.ts */}
+          {projects.map((project) => (
+            <div
+              key={project.title}
+              className={project.wide ? "col-span-6" : "col-span-6 md:col-span-3"}
+            >
+              <ProjectCard
+                title={project.title}
+                category={project.category}
+                year={project.year}
+                href={project.href}
+                src={project.thumbnail}
+                info={project.href ? undefined : "· Coming soon"}
+              />
+            </div>
+          ))}
         </div>
       </section>
     </Container>
