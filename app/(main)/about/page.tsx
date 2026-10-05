@@ -32,13 +32,13 @@ export default function About() {
       >
         <div className="grid grid-cols-12 gap-4">
           <div
-            className="col-span-6 col-start-4 flex flex-col gap-40"
+            className="col-span-12 md:col-span-8 md:col-start-3 lg:col-span-6 lg:col-start-4 flex flex-col gap-24 md:gap-40"
             style={{ paddingTop: "calc(30%)" }}
           >
             {/* 1st part - About me */}
             <div className="flex flex-col gap-10">
               {/* Profile Picture */}
-              <div className="relative w-120 h-80 mx-auto mb-8 overflow-hidden border border-gray-200 hover:scale-105 hover:-rotate-1 transition-all duration-500">
+              <div className="relative w-full max-w-120 aspect-3/2 mx-auto mb-8 overflow-hidden border border-gray-200 hover:scale-105 hover:-rotate-1 transition-all duration-500">
                 <Image
                   src="/images/profile_picture.JPG"
                   alt="A photo of myself"
@@ -159,7 +159,7 @@ export default function About() {
                 <span className="uppercase text-[13px] font-medium text-gray-400">
                   Cooking
                 </span>
-                <div className="grid grid-cols-3 gap-4">
+                <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
                   {cookingPhotos.map((photo) => (
                     <PhotoCard
                       key={photo.label}
@@ -173,7 +173,7 @@ export default function About() {
                 <span className="uppercase text-[13px] font-medium text-gray-400">
                   More of life
                 </span>
-                <div className="grid grid-cols-3 gap-4">
+                <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
                   {hobbyPhotos.map((photo) => (
                     <PhotoCard
                       key={photo.label}
