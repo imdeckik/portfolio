@@ -23,16 +23,17 @@ export default function Footer() {
   }, []);
 
   return (
-    <div className="grid grid-cols-6 grid-rows-3 gap-6">
+    // Phones: 2 columns, stacked. Tablet and up: the original 6-column layout
+    <div className="grid grid-cols-2 gap-6 md:grid-cols-6 md:grid-rows-3">
       {/* Top left: live time */}
-      <div className="col-span-3">
+      <div className="col-span-2 md:col-span-3">
         <p className="text-[15px] font-medium text-white tracking-tight">
           Melbourne, {time}
         </p>
       </div>
 
       {/* Top right: CTA (Click to action) */}
-      <div className="col-span-3">
+      <div className="col-span-2 md:col-span-3">
         <h2 className="text-2xl font-semibold tracking-tight text-white mb-3">
           Let's build something together
         </h2>
@@ -45,7 +46,7 @@ export default function Footer() {
       </div>
 
       {/* Bottom left: empty for now */}
-      <div className="col-span-3 row-span-2 mt-6"></div>
+      <div className="hidden md:block col-span-3 row-span-2 mt-6"></div>
 
       {/* Navigate to: */}
       <div className="col-span-1 mt-6">
@@ -67,7 +68,7 @@ export default function Footer() {
       </div>
 
       {/* Empty for now */}
-      <div className="col-span-1 mt-6"></div>
+      <div className="hidden md:block col-span-1 mt-6"></div>
 
       {/* Connect: */}
       <div className="col-span-1 mt-6">
@@ -93,7 +94,7 @@ export default function Footer() {
       </div>
 
       {/* Bottom bar */}
-      <div className="col-span-3 flex items-end justify-start">
+      <div className="col-span-2 md:col-span-3 flex items-end justify-start">
         <span className="text-[15px] font-medium text-white tracking-tight">
           © 2026 · Designed and built by me
         </span>

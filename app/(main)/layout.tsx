@@ -24,12 +24,12 @@ export default function MainLayout({
             {/* Left: My name*/}
             <Link
               href="/"
-              className="text-sm font-medium text-gray-900 hover:text-accent transition-colors tracking-tight"
+              className="text-sm font-medium text-gray-900 hover:text-accent transition-colors tracking-tight whitespace-nowrap"
             >
               Declan Kikyanto
             </Link>
             {/* Centre: Navigation links */}
-            <div className="flex items-center gap-8">
+            <div className="flex items-center gap-4 md:gap-8">
               <Link
                 href="/"
                 className={`text-sm font-medium tracking-tight transition-colors ${
@@ -42,7 +42,7 @@ export default function MainLayout({
               </Link>
               <Link
                 href="/about"
-                className={`text-sm font-medium tracking-tight transition-colors ${
+                className={`text-sm font-medium tracking-tight whitespace-nowrap transition-colors ${
                   pathname === "/about"
                     ? "text-accent" // Active - you're here
                     : "text-gray-400 hover:text-gray-500" // Inactive - you're not here

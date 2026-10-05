@@ -24,20 +24,20 @@ export default function ProjectCard({
   const content = (
     <>
       {/* Thumbnail here */}
-      <div className="relative h-90 border border-gray-200 bg-white overflow-hidden mb-3">
+      <div className="relative h-60 md:h-72 lg:h-90 border border-gray-200 bg-white overflow-hidden mb-3">
         {src && (
           <Image
             src={src}
             alt={alt}
             width={800}
             height={600}
-            className="absolute top-8 left-8 w-full group-hover:scale-[1.02] transition-transform duration-300"
+            className="absolute top-4 left-4 md:top-8 md:left-8 w-full group-hover:scale-[1.02] transition-transform duration-300"
           />
         )}
       </div>
 
       {/* Card footer */}
-      <div className="flex items-center justify-between">
+      <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1">
         <span className="text-sm font-medium text-gray-900 tracking-tight">
           {title}{" "}
           <span className="text-sm text-gray-400 tracking-tight">{info}</span>

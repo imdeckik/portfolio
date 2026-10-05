@@ -32,7 +32,7 @@ export default function Home() {
         </span>
         <div className="grid grid-cols-6 gap-6">
           {/* Row 1 - two cards */}
-          <div className="col-span-3">
+          <div className="col-span-6 md:col-span-3">
             <ProjectCard
               title="Building an AI-powered search engine"
               category="Product design"
@@ -41,7 +41,7 @@ export default function Home() {
               src="/images/ss-traditional-mode-results.png"
             />
           </div>
-          <div className="col-span-3">
+          <div className="col-span-6 md:col-span-3">
             <ProjectCard
               title="Kintra: design to development"
               category="SwiftUI development"
