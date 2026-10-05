@@ -17,7 +17,7 @@ export default function TabSwitcher({ tabs }: TabSwitcherProps) {
   return (
     <div>
       {/* Tab buttons */}
-      <div className="flex gap-3 mb-4">
+      <div className="flex flex-wrap gap-3 mb-4">
         {tabs.map((tab, index) => (
           <button
             key={tab.label}

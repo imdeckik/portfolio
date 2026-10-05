@@ -6,7 +6,7 @@ type IconCardProps = {
 
 export default function IconCard({ icon, title, description }: IconCardProps) {
   return (
-    <div className="p-6 flex flex-col justify-between gap-16">
+    <div className="p-6 flex flex-col justify-between gap-6 md:gap-16">
       {/* Icon */}
       <div className="text-gray-900">{icon}</div>
 

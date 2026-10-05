@@ -1,4 +1,3 @@
-import Link from "next/link";
 import Image from "next/image";
 import CaseStudySectionProps from "@/app/components/CaseStudySection";
 import Container from "@/app/components/Container";
@@ -6,7 +5,6 @@ import SplitView from "@/app/components/SplitView";
 import TabSwitcher from "@/app/components/TabSwitcher";
 import IconCard from "@/app/components/IconCard";
 import ScreenshotFrame from "@/app/components/ScreenshotFrame";
-import { ImageResponse } from "next/og";
 
 export default function SearchSensei() {
   return (
@@ -27,7 +25,7 @@ export default function SearchSensei() {
       <Container>
         <div className="grid grid-cols-12 gap-4">
           {/* Sticky Sidebar - 2 column */}
-          <aside className="col-span-2 sticky top-8 self-start">
+          <aside className="hidden lg:block lg:col-span-2 sticky top-8 self-start">
             <p className="text-xs font-medium text-gray-400 uppercase mb-2">
               Product Design
             </p>
@@ -87,9 +85,17 @@ export default function SearchSensei() {
           </aside>
 
           {/* Main content - 10 columns */}
-          <div className="col-span-10">
+          <div className="col-span-12 lg:col-span-10">
+            {/* Title - only below lg, where the sidebar is hidden */}
+            <div className="lg:hidden mb-10">
+              <p className="text-xs font-medium text-gray-400 uppercase mb-2">
+                Product Design
+              </p>
+              <p className="text-sm text-gray-900">Search Sensei</p>
+            </div>
+
             {/* Meta row */}
-            <section className="grid grid-cols-5 gap-4 pb-6 mb-10">
+            <section className="grid grid-cols-2 md:grid-cols-5 gap-4 pb-6 mb-10">
               <div>
                 <p className="text-xs text-gray-400 uppercase mb-2">Role</p>
                 <p className="text-sm text-gray-900">UX Lead</p>
@@ -110,11 +116,11 @@ export default function SearchSensei() {
                   <li className="text-sm text-gray-900">Prototyping</li>
                 </ul>
               </div>
-              <div />
+              <div className="hidden md:block" />
             </section>
 
             {/* Intro text */}
-            <section className="grid grid-cols-2 gap-4 mb-20">
+            <section className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-20">
               <p className="text-[15px] text-gray-500 leading-normal">
                 When Search Sensei's CEO came to our university capstone, he had
                 a platform with real enterprise ambition and no UI to show for
@@ -147,7 +153,7 @@ export default function SearchSensei() {
               title="Search has gotten smarter. The experience hasn't kept up."
               description="AI can now answer questions directly, but most interfaces leave users with more questions than answers. Three friction points kept surfacing across existing products:"
             >
-              <div className="grid grid-cols-3 border border-gray-200 divide-x divide-gray-200">
+              <div className="grid grid-cols-1 md:grid-cols-3 border border-gray-200 divide-y md:divide-y-0 md:divide-x divide-gray-200">
                 <IconCard
                   title="Trust and transparency"
                   description="AI gives a direct answer, but its reliability is uncertain"
@@ -204,7 +210,7 @@ export default function SearchSensei() {
               <p className="text-[15px] text-gray-500 leading-normal">
                 These were the final deliverables
               </p>
-              <div className="flex gap-2">
+              <div className="flex flex-wrap gap-2">
                 <div className="px-5 py-2 text-sm font-medium tracking-tight rounded-xl border border-gray-300 text-gray-600">
                   Full functioning prototype
                 </div>
@@ -248,7 +254,7 @@ export default function SearchSensei() {
               <p className="text-[15px] text-gray-500 leading-normal">
                 What we decided to carry into our design:
               </p>
-              <div className="flex gap-2">
+              <div className="flex flex-wrap gap-2">
                 <div className="px-5 py-2 text-sm font-medium tracking-tight rounded-xl border border-gray-300 text-gray-600">
                   Predictive search
                 </div>
@@ -268,13 +274,13 @@ export default function SearchSensei() {
               title="Building the wireframes"
               description="With our research locked in, we moved into wireframing: working out layout, hierarchy, and screen flow before touching any visuals. We covered the full search journey: the opening state, predictive suggestions, the loading state, search results with AI and traditional views, and the sources and citations detail screen."
             >
-              <div className="grid grid-cols-2 gap-4">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div className="relative aspect-video border border-gray-200 bg-white">
                   <Image
                     src="/images/search-sensei-wireframe-default-state.png"
                     alt=""
                     fill
-                    sizes="50vw"
+                    sizes="(min-width: 768px) 50vw, 100vw"
                     className="object-contain object-center"
                   ></Image>
                 </div>
@@ -283,7 +289,7 @@ export default function SearchSensei() {
                     src="/images/search-sensei-wireframe-loading-state.png"
                     alt=""
                     fill
-                    sizes="50vw"
+                    sizes="(min-width: 768px) 50vw, 100vw"
                     className="object-contain object-center"
                   ></Image>
                 </div>
@@ -292,7 +298,7 @@ export default function SearchSensei() {
                     src="/images/search-sensei-wireframe-predictive-search.png"
                     alt=""
                     fill
-                    sizes="50vw"
+                    sizes="(min-width: 768px) 50vw, 100vw"
                     className="object-contain object-center"
                   ></Image>
                 </div>
@@ -301,7 +307,7 @@ export default function SearchSensei() {
                     src="/images/search-sensei-wireframe-result-display.png"
                     alt=""
                     fill
-                    sizes="50vw"
+                    sizes="(min-width: 768px) 50vw, 100vw"
                     className="object-contain object-center"
                   ></Image>
                 </div>
@@ -362,7 +368,7 @@ export default function SearchSensei() {
                 src="/images/ss-default-screen.png"
                 width={2880}
                 height={1640}
-                sizes={"25vw"}
+                sizes="(min-width: 768px) 40vw, 100vw"
               />
               <SplitView
                 title="Search results"
@@ -370,7 +376,7 @@ export default function SearchSensei() {
                 src="/images/ss-traditional-mode-results.png"
                 width={2880}
                 height={1640}
-                sizes={"25vw"}
+                sizes="(min-width: 768px) 40vw, 100vw"
               />
               <SplitView
                 title="AI Chatbot"
@@ -378,7 +384,7 @@ export default function SearchSensei() {
                 src="/images/ss-chatbot.png"
                 width={2880}
                 height={1640}
-                sizes={"25vw"}
+                sizes="(min-width: 768px) 40vw, 100vw"
               />
             </CaseStudySectionProps>
 
@@ -394,13 +400,13 @@ export default function SearchSensei() {
                     label: "Traditional mode",
                     content: (
                       <div className="flex flex-col gap-4">
-                        <div className="w-full h-125 bg-white border border-gray-200 p-3">
+                        <div className="w-full md:h-125 bg-white border border-gray-200 p-3">
                           <Image
                             src="/images/ss-traditional-mode-results.png"
                             alt=""
                             width="2880"
                             height="1640"
-                            sizes="50vw"
+                            sizes="(min-width: 768px) 50vw, 100vw"
                             className="w-full h-auto"
                           />
                         </div>
@@ -418,13 +424,13 @@ export default function SearchSensei() {
                     label: "AI mode",
                     content: (
                       <div className="flex flex-col gap-4">
-                        <div className="w-full h-125 bg-white border border-gray-200 p-3">
+                        <div className="w-full md:h-125 bg-white border border-gray-200 p-3">
                           <Image
                             src="/images/ss-ai-mode.png"
                             alt=""
                             width="2280"
                             height="1640"
-                            sizes="50vw"
+                            sizes="(min-width: 768px) 50vw, 100vw"
                             className="w-full h-auto"
                           />
                         </div>
@@ -454,7 +460,7 @@ export default function SearchSensei() {
                 src="/images/ss-ai_summary_card.png"
                 width={1600}
                 height={750}
-                sizes={"25vw"}
+                sizes="(min-width: 768px) 40vw, 100vw"
               />
               <SplitView
                 title="Primary card"
@@ -462,7 +468,7 @@ export default function SearchSensei() {
                 src="/images/ss-primary_card.png"
                 width={1600}
                 height={320}
-                sizes={"25vw"}
+                sizes="(min-width: 768px) 40vw, 100vw"
               />
               <SplitView
                 title="Normal card"
@@ -470,7 +476,7 @@ export default function SearchSensei() {
                 src="/images/ss-normal_card.png"
                 width={880}
                 height={272}
-                sizes={"25vw"}
+                sizes="(min-width: 768px) 40vw, 100vw"
               />
               <SplitView
                 title="Lists"
@@ -478,7 +484,7 @@ export default function SearchSensei() {
                 src="/images/ss-list.png"
                 width={1600}
                 height={492}
-                sizes={"25vw"}
+                sizes="(min-width: 768px) 40vw, 100vw"
               />
             </CaseStudySectionProps>
 
@@ -488,7 +494,7 @@ export default function SearchSensei() {
               title="What this project taught me"
               description="Three things I'd carry into every project from here:"
             >
-              <div className="grid grid-cols-3 border border-gray-200 divide-x divide-gray-200">
+              <div className="grid grid-cols-1 md:grid-cols-3 border border-gray-200 divide-y md:divide-y-0 md:divide-x divide-gray-200">
                 <IconCard
                   title="Clarity comes from conversation, not the brief"
                   description="Starting from a brief alone wasn't enough. Real clarity only came after several meetings with the client"
