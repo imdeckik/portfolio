@@ -53,27 +53,17 @@ export default function Home() {
         </dl>
       </section>
 
-      <section className="min-h-screen flex flex-col justify-start">
-        <span className="uppercase text-[13px] font-medium text-gray-400 mb-2">
+      <section className="min-h-screen flex flex-col justify-start pt-16 md:pt-24">
+        <span className="uppercase text-[13px] font-medium text-gray-400 mb-4">
           Projects
         </span>
-        <div className="grid grid-cols-6 gap-6">
+        <div className="flex flex-col gap-6">
           {/* Cards come from app/data/projects.ts */}
-          {projects.map((project) => (
-            <div
-              key={project.title}
-              className={project.wide ? "col-span-6" : "col-span-6 md:col-span-3"}
-            >
-              <ProjectCard
-                title={project.title}
-                category={project.category}
-                year={project.year}
-                href={project.href}
-                src={project.thumbnail}
-                info={project.href ? undefined : "· Coming soon"}
-              />
-            </div>
-          ))}
+          {projects
+            .filter((project) => !project.hidden)
+            .map((project) => (
+              <ProjectCard key={project.title} {...project} />
+            ))}
         </div>
       </section>
     </Container>
