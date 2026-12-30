@@ -11,23 +11,26 @@ export default function WorkLayout({
 }) {
   return (
     <>
-      <nav className="border-b border-gray-200">
-        <Container>
-          <div className="flex items-center justify-between h-18">
-            <span className="text-sm font-medium text-gray-900 tracking-tight">
-              Declan Kikyanto
-            </span>
-            <Link
-              href="/"
-              className="text-sm text-gray-400 hover:text-gray-900 transition-colors"
-            >
-              Back
-            </Link>
-          </div>
-        </Container>
-      </nav>
+      {/* Case study pages: light grey page, white cards */}
+      <div className="bg-page">
+        <nav className="border-b border-gray-200">
+          <Container>
+            <div className="flex items-center justify-between h-18">
+              <span className="text-small font-medium text-gray-900 tracking-tight">
+                Declan Kikyanto
+              </span>
+              <Link
+                href="/"
+                className="text-small text-gray-400 hover:text-gray-900 transition-colors"
+              >
+                Back
+              </Link>
+            </div>
+          </Container>
+        </nav>
 
-      <main>{children}</main>
+        <main>{children}</main>
+      </div>
 
       {/* Footer */}
       <Footer />

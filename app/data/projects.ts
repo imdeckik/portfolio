@@ -38,10 +38,10 @@ export const projects: Project[] = [
     title: "Kintra",
     category: "SwiftUI development",
     year: "2025",
-    // DRAFT copy, guessed from the screens - rewrite in your own words
     headline: "Healthy habits are better together",
     summary:
-      "A SwiftUI wellbeing app for partners. Log water, steps and mood, then check in on how your partner's day is going.",
+      "A SwiftUI wellbeing app for couples. Log water, steps and mood, and watch your two orbs merge when you both hit your goals.",
+    href: "/work/kintra",
     phones: [
       { src: "/images/kintra/kintra-cover-1.png", width: 785, height: 1605 },
       { src: "/images/kintra/kintra-cover-2.png", width: 785, height: 1605 },

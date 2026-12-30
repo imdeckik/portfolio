@@ -34,7 +34,7 @@ export default function ProjectCard({
     meta: themed ? "opacity-80" : "text-gray-400",
     divider: themed ? "opacity-60" : "text-gray-300",
     headline: themed ? "" : "text-gray-900",
-    summary: themed ? "opacity-90" : "text-gray-500",
+    summary: themed ? "opacity-90" : "text-text-body",
   };
 
   const content = (
@@ -73,7 +73,7 @@ export default function ProjectCard({
             {headline}
           </h3>
         </div>
-        <p className={`text-sm md:text-[15px] leading-normal ${text.summary}`}>
+        <p className={`text-small md:text-body leading-normal ${text.summary}`}>
           {summary}
         </p>
       </div>
@@ -121,7 +121,7 @@ export default function ProjectCard({
     </>
   );
 
-  const cardClasses = `relative flex flex-col overflow-hidden rounded-2xl lg:flex-row lg:min-h-112 xl:min-h-128 ${theme ? "" : "bg-bg border border-gray-100"}`;
+  const cardClasses = `relative flex flex-col overflow-hidden rounded-2xl lg:flex-row lg:min-h-112 xl:min-h-128 ${theme ? "" : "bg-surface"}`;
   const cardStyle = theme ? { background: theme.background } : undefined;
 
   // No href -> a plain, non-clickable card

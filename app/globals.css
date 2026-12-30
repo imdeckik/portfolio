@@ -9,8 +9,23 @@
 
 @theme {
   --color-accent: #4a85d9;
-  --color-bg: #f5f5f7;
+  --color-text-body: #838d9a; /* body text. Class: text-text-body */
+  --color-positive: #59c56f;
+  --color-bg: #fafafa;
+  --color-surface: #f7f7f7; /* grey surfaces: project cover cards (no theme), case study hero. Class: bg-surface */
+  --color-page: #fff; /* page background (home, about, case studies) */
   --font-abalone: "Abalone_Smile";
+
+  /* Text sizes - change once, updates the whole site.
+     Each makes a class: --text-body → text-body. A leading-* class on an element still overrides the line height */
+  --text-heading: 1.25rem; /* 20px - case study section titles */
+  --text-heading--line-height: 1.2;
+  --text-body: 0.9375rem; /* 15px - paragraphs */
+  --text-body--line-height: 1.5;
+  --text-small: 0.875rem; /* 14px - card text, nav, captions */
+  --text-small--line-height: 1.43;
+  --text-label: 0.8125rem; /* 13px - uppercase labels */
+  --text-label--line-height: 1.38;
 }
 
 html {

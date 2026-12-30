@@ -16,6 +16,21 @@ import TabSwitcher from "@/app/components/TabSwitcher";
 import IconCard from "@/app/components/IconCard";
 import ScreenshotFrame from "@/app/components/ScreenshotFrame";
 import Pill from "@/app/components/Pill";
+import type { Metadata } from "next";
+
+// Browser tab title + link preview text. Title becomes "Project name case study — Declan Kikyanto"
+const description = "One sentence on what the project is and what you did.";
+
+export const metadata: Metadata = {
+  title: "Project name case study",
+  description,
+  openGraph: {
+    title: "Project name case study — Declan Kikyanto",
+    description,
+    url: "/work/project-folder-name",
+    images: "/opengraph-image", // keep this, or the preview loses its image
+  },
+};
 
 export default function Template() {
   return (
@@ -60,7 +75,7 @@ export default function Template() {
         title="Section title"
         description="Section text."
       >
-        <div className="grid grid-cols-1 md:grid-cols-3 border border-gray-200 divide-y md:divide-y-0 md:divide-x divide-gray-200">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
           <IconCard title="Point one" description="Short explanation" />
           <IconCard title="Point two" description="Short explanation" />
           <IconCard title="Point three" description="Short explanation" />

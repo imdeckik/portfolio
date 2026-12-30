@@ -30,7 +30,7 @@ export default function Footer() {
         <div className="grid grid-cols-2 gap-6 md:grid-cols-6 md:grid-rows-3">
           {/* Top left: live time */}
           <div className="col-span-2 md:col-span-3">
-            <p className="text-[15px] font-medium text-white tracking-tight">
+            <p className="text-body font-medium text-white tracking-tight">
               Melbourne, {time}
             </p>
           </div>
@@ -38,11 +38,11 @@ export default function Footer() {
           {/* Top right: CTA (Click to action) */}
           <div className="col-span-2 md:col-span-3">
             <h2 className="text-2xl font-semibold tracking-tight text-white mb-3">
-              Let's build something together
+              Let’s build something together
             </h2>
             <a
               href="mailto:declankikyanto27@gmail.com"
-              className="inline-block text-[15px] text-accent font-medium bg-white px-4 py-1.5 hover:scale-105 hover:-rotate-1 transition-all rounded-full duration-500"
+              className="inline-block text-body text-accent font-medium bg-white px-4 py-1.5 hover:scale-105 hover:-rotate-1 transition-all rounded-full duration-500"
             >
               declankikyanto27@gmail.com
             </a>
@@ -53,19 +53,19 @@ export default function Footer() {
 
           {/* Navigate to: */}
           <div className="col-span-1 mt-6">
-            <p className="text-[15px] font-medium text-[#aacdff] mb-4">Pages</p>
+            <p className="text-body font-medium text-[#aacdff] mb-4">Pages</p>
             <div className="flex flex-col gap-3">
               <Link
                 href="/"
-                className="text-[15px] font-medium text-white hover:text-[#aacdff] transition-colors"
+                className="text-body font-medium text-white hover:text-[#aacdff] transition-colors"
               >
                 Work
               </Link>
               <Link
                 href="/about"
-                className="text-[15px] font-medium text-white hover:text-[#aacdff] transition-colors"
+                className="text-body font-medium text-white hover:text-[#aacdff] transition-colors"
               >
-                About Me
+                About
               </Link>
             </div>
           </div>
@@ -75,13 +75,13 @@ export default function Footer() {
 
           {/* Connect: */}
           <div className="col-span-1 mt-6">
-            <p className="text-[15px] font-medium text-[#aacdff] mb-4">Connect</p>
+            <p className="text-body font-medium text-[#aacdff] mb-4">Connect</p>
             <div className="flex flex-col gap-3">
               <a
-                href="https://linkedin.com/in/declankikyanto"
+                href="https://www.linkedin.com/in/declan-kikyanto/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-[15px] font-medium text-white hover:text-[#aacdff] transition-colors"
+                className="text-body font-medium text-white hover:text-[#aacdff] transition-colors"
               >
                 LinkedIn
               </a>
@@ -89,7 +89,7 @@ export default function Footer() {
                 href="https://github.com/imdeckik"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-[15px] font-medium text-white hover:text-[#aacdff] transition-colors"
+                className="text-body font-medium text-white hover:text-[#aacdff] transition-colors"
               >
                 GitHub
               </a>
@@ -98,7 +98,7 @@ export default function Footer() {
 
           {/* Bottom bar */}
           <div className="col-span-2 md:col-span-3 flex items-end justify-start">
-            <span className="text-[15px] font-medium text-white tracking-tight">
+            <span className="text-body font-medium text-white tracking-tight">
               © 2026 · Designed and built by me
             </span>
           </div>

@@ -20,7 +20,7 @@ export default function PhotoCard({ src, label, alt = "" }: PhotoCardProps) {
           />
         )}
       </div>
-      <p className="text-xs text-gray-500">{label}</p>
+      <p className="text-label text-text-body">{label}</p>
     </div>
   );
 }

@@ -14,21 +14,29 @@ export default function CaseStudySection({
   id,
 }: CaseStudySectionProps) {
   return (
-    <section id={id} className="mb-24 md:mb-40 w-full lg:w-8/10 scroll-mt-8">
-      {/* Label */}
-      <p className="text-xs font-medium text-gray-400 uppercase mb-4">
-        {label}
-      </p>
+    <section id={id} className="mb-40 md:mb-64 w-full lg:w-8/10 scroll-mt-8">
+      {/* Label - small green dot + uppercase text */}
+      {label && (
+        <div className="flex items-center gap-2 mb-4">
+          <span
+            aria-hidden="true"
+            className="size-2 shrink-0 rounded-xs bg-gray-300"
+          />
+          <p className="text-label font-medium text-gray-400 uppercase leading-none">
+            {label}
+          </p>
+        </div>
+      )}
 
       {/* Title */}
-      <h2 className="text-xl font-medium text-gray-900 leading-none mb-4 tracking-tight">
+      <h2 className="text-heading font-medium text-gray-900 leading-none mb-4">
         {title}
       </h2>
 
       <div className="flex flex-col gap-4">
         {/* Optional description */}
         {description && (
-          <p className="text-[15px] text-gray-500 leading-normal">
+          <p className="text-base text-text-body leading-normal">
             {description}
           </p>
         )}

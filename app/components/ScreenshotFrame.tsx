@@ -5,6 +5,7 @@ type ScreenshotFrameProps = {
   alt: string;
   width: number;
   height: number;
+  framed?: boolean; // true = rounded --color-bg box with padding around the image
 };
 
 export default function ScreenshotFrame({
@@ -12,15 +13,18 @@ export default function ScreenshotFrame({
   alt,
   width,
   height,
+  framed = false,
 }: ScreenshotFrameProps) {
   return (
-    <div className="">
+    <div className={framed ? "rounded-2xl bg-surface" : ""}>
       <Image
         src={src}
         alt={alt}
         width={width}
         height={height}
-        className="w-full border border-gray-200"
+        className={
+          framed ? "w-full rounded-lg" : "w-full rounded-2xl border border-gray-100"
+        }
       />
     </div>
   );
